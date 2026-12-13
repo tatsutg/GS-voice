@@ -10114,7 +10114,7 @@
    ! 287_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
    ! 287_VOICE_SKILL_ALL: same audio as an earlier button, skipped
 
-== 288 Awoken Saku  forms [5, 6]  sheets ['288', '3288']  buttons 34  clips 41
+== 288 Awoken Saku  forms [5, 6]  sheets ['288', '3288']  buttons 35  clips 42
    Attack 1                           generic          288_VOICE_ATTACK_A  x3
    Attack 2                           generic          288_VOICE_ATTACK_B  x2
    Attack 3                           generic          288_VOICE_ATTACK_C  x2
@@ -10126,6 +10126,7 @@
    Skill 2                            generic          288_VOICE_SKILL_B  x1
    Skill 3                            generic          288_VOICE_SKILL_C  x1
    Arts cut in                        generic          288_VOICE_FULLARTS_CUTIN  x1
+   True Arts cut in                   own              288_VOICE_FULLARTS_CUTIN_B_01  x1
    During Arts                        generic          288_VOICE_FULLARTS_NOW  x1
    During True Arts                   generic          288_VOICE_FULLARTS_NOW_B  x1
    Arts                               own              288_VOICE_FULLARTS_RANK5_01  x1
@@ -10149,10 +10150,7 @@
    Free Voice 3                       generic          3288_VOICE_FREE_C  x1
    Free Voice 4                       generic          3288_VOICE_FREE_D  x1
    Free Voice 5                       generic          3288_VOICE_FREE_E  x1
-   ! 288: 1 bank cue(s) not in sound_master: 288_VOICE_FULLARTS_CUTIN_B01
-   ! 288_VOICE_FULLARTS_CUTIN_B_01: no audio in 288.acb
    ! 288_VOICE_FULLARTS_CUTIN_B_02: no audio in 288.acb
-   ! 288_VOICE_FULLARTS_CUTIN_B01: no audio in 288.acb
    ! 288_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
    ! 288_VOICE_SKILL_ALL: same audio as an earlier button, skipped
 
@@ -16427,7 +16425,7 @@
    ! 437_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
    ! 437_VOICE_SKILL_ALL: same audio as an earlier button, skipped
 
-== 438 聖女ジュノー（ハロウィンver）  forms [6, 7]  sheets ['438', '3438']  buttons 39  clips 46  [hand-made entry kept]
+== 438 Glorified Demolisher Juno  forms [6, 7]  sheets ['438', '3438']  buttons 39  clips 46  [hand-made entry kept]
    Attack 1                           generic          438_VOICE_ATTACK_A  x3
    Attack 3                           generic          438_VOICE_ATTACK_C  x2
    When Item                          generic          438_VOICE_ITEM  x2
@@ -16470,7 +16468,7 @@
    ! 438_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
    ! 438_VOICE_SKILL_ALL: same audio as an earlier button, skipped
 
-== 439 赤月王ヴォックス（ハロウィンver）  forms [6, 7]  sheets ['439', '3439']  buttons 38  clips 44  [hand-made entry kept]
+== 439 Final Nocturne Vox  forms [6, 7]  sheets ['439', '3439']  buttons 38  clips 44  [hand-made entry kept]
    Attack 1                           generic          439_VOICE_ATTACK_A  x3
    Attack 3                           generic          439_VOICE_ATTACK_C  x2
    When Item                          generic          439_VOICE_ITEM  x2
@@ -16557,6 +16555,105 @@
    Stamp 2                            fallback         3440_VOICE_STAMP_B  x1
    ! 440_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
    ! 440_VOICE_SKILL_ALL: same audio as an earlier button, skipped
+
+== 441 聖女イリス  forms [6, 7]  sheets ['441', '3441']  buttons 42  clips 49
+   Attack 1                           generic          441_VOICE_ATTACK_A  x3
+   Attack 2                           generic          441_VOICE_ATTACK_B  x2
+   Attack 3                           generic          441_VOICE_ATTACK_C  x2
+   When Item                          generic          441_VOICE_ITEM  x2
+   Damage 1                           generic          441_VOICE_DAMAGE_A  x2
+   Damage 2                           generic          441_VOICE_DAMAGE_B  x1
+   Damage 3                           generic          441_VOICE_DAMAGE_C  x1
+   Skill 1                            generic          441_VOICE_SKILL_A  x1
+   Skill 2                            generic          441_VOICE_SKILL_B  x1
+   Skill 3                            generic          441_VOICE_SKILL_C  x1
+   Arts cut in                        generic          441_VOICE_FULLARTS_CUTIN  x1
+   True Arts cut in                   generic          441_VOICE_FULLARTS_CUTIN_B  x1
+   Super Arts cut in                  generic          441_VOICE_FULLARTS_CUTIN_C  x1
+   During Arts                        generic          441_VOICE_FULLARTS_NOW  x1
+   During Super Arts                  generic          441_VOICE_FULLARTS_NOW_C  x1
+   Name of Arts                       generic          441_VOICE_FULLARTS_RANK5  x1
+   Name of True Arts                  generic          441_VOICE_FULLARTS_RANK6  x1
+   Name of Super Arts                 generic          441_VOICE_FULLARTS_RANK7  x1
+   Super Arts 2                       own              441_VOICE_FULLARTS_RANK7_B  x1
+   Protagonize cut in                 own              441_VOICE_FULLARTS_CUTIN_HERO  x1
+   Start Battle                       own              441_VOICE_BATTLESTART  x1
+   Victory                            generic          441_VOICE_BATTLEWIN_A  x1
+   Tough Victory                      generic          441_VOICE_BATTLEWIN_B  x1
+   Fallen                             generic          441_VOICE_DOWN  x2
+   Waiting for continue               generic          441_VOICE_CONTINUE_RECEPTION  x1
+   Continue battle                    generic          441_VOICE_CONTINUE_DECISION  x1
+   Enhance (6★)                       generic          3441_VOICE_STRENGTH_06  x1
+   Enhance (7★)                       generic          3441_VOICE_STRENGTH_07  x1
+   Ascend                             generic          3441_VOICE_EVOLUTION_07  x1
+   Summon (6★)                        generic          3441_VOICE_DROP_06  x1
+   Summon (7★)                        generic          3441_VOICE_DROP_07  x1
+   LUCK MAX                           generic          3441_VOICE_LUCKMAX  x1
+   Max Limit Break                    generic          3441_VOICE_LIMITBREAK  x1
+   When chosen to party               generic          3441_VOICE_PARTY  x1
+   Free Voice 1                       generic          3441_VOICE_FREE_A  x1
+   Free Voice 2                       generic          3441_VOICE_FREE_B  x1
+   Free Voice 3                       generic          3441_VOICE_FREE_C  x1
+   Free Voice 4                       generic          3441_VOICE_FREE_D  x1
+   Free Voice 5                       generic          3441_VOICE_FREE_E  x1
+   Free Voice 6                       generic          3441_VOICE_FREE_F  x1
+   Stamp 1                            fallback         3441_VOICE_STAMP_A  x1
+   Stamp 2                            fallback         3441_VOICE_STAMP_B  x1
+   ! 441_VOICE_FULLARTS_NOW_B: hidden in the game menu (blank unit row), kept
+   ! 441_VOICE_FULLARTS_NOW_B: same audio as an earlier button, skipped
+   ! 441_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
+   ! 441_VOICE_SKILL_ALL: same audio as an earlier button, skipped
+
+== 442 プロフェッサー・クロム  forms [6, 7]  sheets ['442', '3442']  buttons 43  clips 50
+   Attack 1                           generic          442_VOICE_ATTACK_A  x3
+   Attack 2                           generic          442_VOICE_ATTACK_B  x2
+   Attack 3                           generic          442_VOICE_ATTACK_C  x2
+   When Item                          generic          442_VOICE_ITEM  x2
+   Damage 1                           generic          442_VOICE_DAMAGE_A  x2
+   Damage 2                           generic          442_VOICE_DAMAGE_B  x1
+   Damage 3                           generic          442_VOICE_DAMAGE_C  x1
+   Skill 1                            generic          442_VOICE_SKILL_A  x1
+   Skill 2                            generic          442_VOICE_SKILL_B  x1
+   Skill 3                            generic          442_VOICE_SKILL_C  x1
+   Arts cut in                        generic          442_VOICE_FULLARTS_CUTIN  x1
+   True Arts cut in                   generic          442_VOICE_FULLARTS_CUTIN_B  x1
+   Super Arts cut in                  generic          442_VOICE_FULLARTS_CUTIN_C  x1
+   During Arts                        generic          442_VOICE_FULLARTS_NOW  x1
+   During True Arts                   generic          442_VOICE_FULLARTS_NOW_B  x1
+   During Super Arts                  generic          442_VOICE_FULLARTS_NOW_C  x1
+   Name of Arts                       generic          442_VOICE_FULLARTS_RANK5  x1
+   Name of True Arts                  generic          442_VOICE_FULLARTS_RANK6  x1
+   Name of Super Arts                 generic          442_VOICE_FULLARTS_RANK7  x1
+   Super Arts 2                       own              442_VOICE_FULLARTS_RANK7_B  x1
+   Protagonize cut in                 own              442_VOICE_FULLARTS_CUTIN_HERO  x1
+   Start Battle                       own              442_VOICE_BATTLESTART  x1
+   Victory                            generic          442_VOICE_BATTLEWIN_A  x1
+   Tough Victory                      generic          442_VOICE_BATTLEWIN_B  x1
+   Fallen                             generic          442_VOICE_DOWN  x2
+   Waiting for continue               generic          442_VOICE_CONTINUE_RECEPTION  x1
+   Continue battle                    generic          442_VOICE_CONTINUE_DECISION  x1
+   Enhance (6★)                       generic          3442_VOICE_STRENGTH_06  x1
+   Enhance (7★)                       generic          3442_VOICE_STRENGTH_07  x1
+   Ascend                             generic          3442_VOICE_EVOLUTION_07  x1
+   Summon (6★)                        generic          3442_VOICE_DROP_06  x1
+   Summon (7★)                        generic          3442_VOICE_DROP_07  x1
+   LUCK MAX                           generic          3442_VOICE_LUCKMAX  x1
+   Max Limit Break                    generic          3442_VOICE_LIMITBREAK  x1
+   When chosen to party               generic          3442_VOICE_PARTY  x1
+   Free Voice 1                       generic          3442_VOICE_FREE_A  x1
+   Free Voice 2                       generic          3442_VOICE_FREE_B  x1
+   Free Voice 3                       generic          3442_VOICE_FREE_C  x1
+   Free Voice 4                       generic          3442_VOICE_FREE_D  x1
+   Free Voice 5                       generic          3442_VOICE_FREE_E  x1
+   Free Voice 6                       generic          3442_VOICE_FREE_F  x1
+   Stamp 1                            fallback         3442_VOICE_STAMP_A  x1
+   Stamp 2                            fallback         3442_VOICE_STAMP_B  x1
+   ! 442_VOICE_ATTACK_RANDOM: same audio as an earlier button, skipped
+   ! 442_VOICE_SKILL_ALL: same audio as an earlier button, skipped
+
+== 443 クロム  forms [6, 7]  sheets ['443', '3443']  buttons 0  clips 0
+
+== 444 ガーネット  forms [6, 7]  sheets ['444', '3444']  buttons 0  clips 0
 
 == 501 Magi "Lote"  forms [1]  sheets ['12', '3012']  buttons 34  clips 45
    Attack 1                           generic          012_VOICE_ATTACK_A  x2
